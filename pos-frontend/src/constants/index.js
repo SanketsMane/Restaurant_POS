@@ -1,13 +1,14 @@
-import pizza from '../assets/images/Margherita Pizza.jpg'
-import burger from '../assets/images/cheese-burger.jpg'
-import bananaMilkShake from '../assets/images/banana_milkshake_73300_16x9.jpg.webp'
-import berrySmoothie from '../assets/images/BerrySmoothie.jpg'
-import chickenRice from '../assets/images/chicken-fried-rice.jpg'
-import chocCake from '../assets/images/chocolate-lava-cake.jpg'
-import lasagna from '../assets/images/classic-beef-lasanga.png'
-import pankCake from '../assets/images/FluffyJapanesePancakes-e6d7773.jpg'
-import juice from '../assets/images/hero5.png'
-import iceCream from '../assets/images/hero12.png'
+// Use data URLs for images to avoid network issues
+const pizza = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%234CAF50'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EMargherita Pizza%3C/text%3E%3C/svg%3E"
+const burger = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23FF9800'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3ECheese Burger%3C/text%3E%3C/svg%3E"
+const bananaMilkShake = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23FFC107'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-family='Arial, sans-serif'%3EBanana Milkshake%3C/text%3E%3C/svg%3E"
+const berrySmoothie = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23E91E63'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EBerry Smoothie%3C/text%3E%3C/svg%3E"
+const chickenRice = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23795548'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EChicken Rice%3C/text%3E%3C/svg%3E"
+const chocCake = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%233F51B5'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-family='Arial, sans-serif'%3EChocolate Cake%3C/text%3E%3C/svg%3E"
+const lasagna = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%239C27B0'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EBeef Lasagna%3C/text%3E%3C/svg%3E"
+const pankCake = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%2300BCD4'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EPancakes%3C/text%3E%3C/svg%3E"
+const juice = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23CDDC39'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EFresh Juice%3C/text%3E%3C/svg%3E"
+const iceCream = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23FF5722'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='Arial, sans-serif'%3EIce Cream%3C/text%3E%3C/svg%3E"
 
 
 

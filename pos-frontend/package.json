@@ -1,7 +1,13 @@
 {
-  "name": "pos-frontend",
+  "name": "restaurant-pos-frontend",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Restaurant POS System Frontend - React application by SanketsMane",
+  "author": "SanketsMane <https://github.com/SanketsMane>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SanketsMane/POS.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

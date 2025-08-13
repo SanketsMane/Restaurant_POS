@@ -13,9 +13,15 @@ public class RazorPayConfig {
     // Getters and setters
     private String keyId;
     private String keySecret;
+    
+    private static String staticKeySecret;
 
-    public static String getKeySecret() {
-        return  RazorPayConfig.getKeySecret();
+    public String getKeySecret() {
+        return keySecret;
+    }
+    
+    public static String getStaticKeySecret() {
+        return staticKeySecret;
     }
 
     @Bean
@@ -29,5 +35,6 @@ public class RazorPayConfig {
 
     public void setKeySecret(String keySecret) {
         this.keySecret = keySecret;
+        staticKeySecret = keySecret;
     }
 }

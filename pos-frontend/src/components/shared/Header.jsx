@@ -36,7 +36,7 @@ function Header() {
             { /* LOGO */}
             <div onClick={() => navigate("/")} className="flex items-center gap-2 cursor-pointer">
                 <img src={logo} className="h-8 w-8" alt="restro logo"/>
-                <h1 className="text-1g font-semibold text-[#f5f5f5]">Dine-pos</h1>
+                <h1 className="text-1g font-semibold text-[#f5f5f5]">Formonex-Restorent POS</h1>
             </div>
 
             { /* SEARCH */}

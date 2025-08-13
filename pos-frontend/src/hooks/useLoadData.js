@@ -20,15 +20,23 @@ const useLoadData = () => {
                 dispatch(setUser({_id, name, email, phone, role}))
 
             } catch (error) {
-                dispatch(removeUser());
-                navigate("/auth")
-                console.log(error);
+                // Only redirect to auth if we're not already on the auth page
+                if (window.location.pathname !== '/auth') {
+                    dispatch(removeUser());
+                    navigate("/auth");
+                }
+                console.log('Authentication required:', error.message);
             } finally {
                 setIsLoading(false)
             }
         }
 
-        fetchUser();
+        // Only fetch user data if we're not on the auth page
+        if (window.location.pathname !== '/auth') {
+            fetchUser();
+        } else {
+            setIsLoading(false);
+        }
 
     }, [dispatch, navigate]);
 

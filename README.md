@@ -6,7 +6,12 @@
 ![Razorpay](https://img.shields.io/badge/Razorpay-Payment_Gateway-blueviolet)
 ![Ngrok](https://img.shields.io/badge/Ngrok-Tunneling-orange)
 
-A modern restaurant POS system with Spring Boot backend and React frontend, featuring integrated payment processing via Razorpay.
+# 🍽️ Restaurant POS System - Complete Restaurant Management Solution
+
+A comprehensive **Restaurant POS System** built with **Spring Boot** and **React** for modern restaurant management needs.
+
+**Repository Owner:** [SanketsMane](https://github.com/SanketsMane)  
+**GitHub Profile:** [@SanketsMane](https://github.com/SanketsMane)
 
 ![Home Interface](home-interface.png)
 ![Admin Dashboard](admin-dashboard.png)
@@ -115,19 +120,17 @@ Ingredient stock updates dynamically as dishes are sold.
 ## 💻 Local Setup
 
 ```bash
-# Clone the repo
-git clone https://github.com/Milinda55/smart-dine-pos.git
-cd resto-pos-mern
+git clone https://github.com/SanketsMane/POS.git
+cd POS
 
-# Backend Setup
-cd pos-backend
+# Start Backend
+cd restaurant-pos-backend
+mvn spring-boot:run
+
+# Start Frontend (in new terminal)
+cd ../restaurant-pos-frontend
 npm install
 npm run dev
-
-# Frontend Setup
-cd ../pos-frontend
-npm install
-npm start
 ```
 
 ## 📃 License

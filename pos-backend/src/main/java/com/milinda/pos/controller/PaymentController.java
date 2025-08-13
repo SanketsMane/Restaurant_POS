@@ -106,7 +106,7 @@ public class PaymentController {
         String data = orderId + "|" + paymentId;
         Mac sha256_HMAC = Mac.getInstance("HmacSHA256");
         SecretKeySpec secret_key = new SecretKeySpec(
-                RazorPayConfig.getKeySecret().getBytes(StandardCharsets.UTF_8),
+                RazorPayConfig.getStaticKeySecret().getBytes(StandardCharsets.UTF_8),
                 "HmacSHA256"
         );
         sha256_HMAC.init(secret_key);

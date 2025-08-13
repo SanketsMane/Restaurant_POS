@@ -1,6 +1,7 @@
 import React, {useState} from 'react';
-import restaurant from "../assets/images/restaurant.jpg";
-import logo from "../assets/images/logo.png"
+// Use data URLs for images to avoid network issues
+const restaurant = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600' viewBox='0 0 800 600'%3E%3Crect width='800' height='600' fill='%23607D8B'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='24' font-family='Arial, sans-serif'%3ERestaurant Interior%3C/text%3E%3C/svg%3E";
+const logo = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100' viewBox='0 0 200 100'%3E%3Crect width='200' height='100' fill='%232196F3'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='14' font-family='Arial, sans-serif'%3ERestaurant POS System%3C/text%3E%3C/svg%3E";
 import Register from "../components/auth/Register.jsx";
 import Login from "../components/auth/Login.jsx";
 
