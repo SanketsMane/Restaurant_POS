@@ -16,9 +16,14 @@ const tabs = ["Metrics", "Orders", "Payments"];
 function Dashboard() {
 
     const [isTableModelOpen, setIsTableModelOpen] = useState(false)
+    const [isCategoryModalOpen, setIsCategoryModalOpen] = useState(false)
+    const [isDishModalOpen, setIsDishModalOpen] = useState(false)
     const [activeTab, setActiveTab] = useState("Metrics");
+    
     const handleOpenModel = (action) => {
         if (action === "table") setIsTableModelOpen(true)
+        if (action === "category") setIsCategoryModalOpen(true)
+        if (action === "dishes") setIsDishModalOpen(true)
     }
 
     return (
@@ -49,7 +54,9 @@ function Dashboard() {
             {activeTab === "Metrics" && <Metrics />}
             {activeTab === "Orders" && <RecentOrders />}
 
-            {isTableModelOpen && <Model setIsTableModelOpen={setIsTableModelOpen} />}
+            {isTableModelOpen && <Model modalType="table" setIsModalOpen={setIsTableModelOpen} />}
+            {isCategoryModalOpen && <Model modalType="category" setIsModalOpen={setIsCategoryModalOpen} />}
+            {isDishModalOpen && <Model modalType="dish" setIsModalOpen={setIsDishModalOpen} />}
 
         </div>
     );

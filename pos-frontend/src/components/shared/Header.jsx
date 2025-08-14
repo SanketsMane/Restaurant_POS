@@ -1,6 +1,6 @@
 import React, {useState} from 'react';
 import {FaBell, FaSearch, FaUserCircle} from "react-icons/fa";
-import logo from '../../assets/react.svg'
+import {IoRestaurant} from "react-icons/io5";
 import {useDispatch, useSelector} from "react-redux";
 import {IoLogOut} from "react-icons/io5";
 import {logout} from "../../https/index.js";
@@ -35,8 +35,10 @@ function Header() {
         <header className="flex justify-between items-center py-4 px-8 bg-[#1a1a1a]">
             { /* LOGO */}
             <div onClick={() => navigate("/")} className="flex items-center gap-2 cursor-pointer">
-                <img src={logo} className="h-8 w-8" alt="restro logo"/>
-                <h1 className="text-1g font-semibold text-[#f5f5f5]">Formonex-Restorent POS</h1>
+                <div className="h-8 w-8 bg-[#f6b100] rounded-full flex items-center justify-center">
+                    <IoRestaurant className="h-5 w-5 text-black" />
+                </div>
+                <h1 className="text-1g font-semibold text-[#f5f5f5]">SmartDine POS</h1>
             </div>
 
             { /* SEARCH */}
